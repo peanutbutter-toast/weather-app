@@ -1,0 +1,37 @@
+<html>
+    <head>
+        <title>whether or not?</title>
+        <link rel="stylesheet" href="styles.css">
+    </head>
+    <body>
+        <h1>whether</h1>
+        <h2>or not</h2> <!-- add umbrella question mark icon-->
+        
+        <!--input -->
+        <label for="city">city:</label>
+        <input type="text" id="city" placeholder="six seven city"> 
+
+        <!--sun shaped button-->
+        <button type="button" id="submit">get weather <img id="buttonImg"
+            src="assets/button-sun.png"></button>
+
+        <!--floating questions-->
+        <p id="questions">click on a question!</p>
+        <button type="button" id="umbrella">umbrella or not?</button>
+        <button type="button" id="sunglasses">sunglasses or not?</button>
+        <!-- output popup-->
+        <dialog id="output">
+            <h1 id="city1">Toronto</h1> <!--set default text to toronto for styling-->
+            <div id="degreeArea">
+                <img>
+                <p id="degrees">67</p>
+            </div>
+            <p id="description"></p>
+            <p id="answer"></p>
+            <button type="button" id="close">close</button>
+
+        </dialog>
+        <script src="app.js"></script>
+
+    </body>
+</html>
