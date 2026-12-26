@@ -1,4 +1,213 @@
-#buttonImg{
-    width: 20px;
-    height: 20px;
+
+
+.buttonImg{
+    width: 50px;
+    height: 50px;
 }
+
+body{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+    background-color: rgba(3, 1, 16, 0.904);
+    padding: 100px;
+}
+
+h1{
+    color: rgb(190, 220, 232);
+    font-family: "Space Mono";
+    font-weight: bold;
+    font-size: 100px;
+    margin-bottom: 0px;
+
+}
+
+h2{
+    font-style: italic;
+    color: rgba(255, 255, 255, 0.19); 
+    font-family: monospace;
+    font-size: 50px;
+    margin-top: 10px;
+
+}
+
+input{
+    background-color: black;
+    color: rgba(255, 255, 255, 0.381); 
+    font-size: 17px;
+    width: 300px;
+    height: 100%;
+    border: 0.5px solid grey;;
+    border-radius: 16px;
+    background-color: black;
+    outline: none;
+    margin-right: 20px;
+    padding: 12px;
+}
+
+input:hover{
+    background-color: rgba(0, 0, 0, 0.169);
+}
+
+
+#cityLabel{
+    color: rgba(255, 255, 255, 0.367); 
+    margin: 15px;
+    font-size: 20px;
+    font-family: Arial;
+
+}
+
+label{
+    margin: 10px;
+    color: rgba(255, 255, 255, 0.255);
+}
+
+#inputArea{
+    margin: 30px;
+    display: flex;
+    flex-direction: row;
+    height: 50px;
+}
+
+
+#submit{
+    background-color: rgba(255, 255, 255, 0.19); 
+    width: 60px;
+    border: none;
+    height: 100%;
+    border-radius: 30%
+}
+
+#submit:hover{
+    background-color: rgba(255, 255, 255, 0.317);
+    scale: 1.1;
+}
+
+#questions{
+    margin: 60px;
+}
+
+
+.toggle-switch {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  user-select: none;
+  font-family: Arial;
+  color: rgb(242, 233, 233);
+}
+
+/* Visually hide checkbox while keeping keyboard and screen-reader access */
+.toggle-switch input[type="checkbox"] {
+  position: absolute;
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+/* Track */
+.switch {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  width: 46px;
+  height: 26px;
+  padding: 3px;
+  box-sizing: border-box;
+  border-radius: 9999px;
+  background-color: #cbd5e1;
+  transition: background-color 180ms ease;
+}
+
+/* Dot inside the track */
+.dot {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background-color: #ffffff;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.25);
+  transform: translateX(0);
+  transition: transform 180ms ease;
+}
+
+/* Checked track state */
+.toggle-switch input[type="checkbox"]:checked + .switch {
+  background-color: #ffffff6f;
+}
+
+/* Slide dot to the right when checked (46px width - 6px horizontal padding - 20px dot = 20px) */
+.toggle-switch input[type="checkbox"]:checked + .switch .dot {
+  transform: translateX(20px);
+}
+dialog{
+    width: 500px;
+    height: 550px;
+    border-radius: 16px;
+    border: 2px solid white; 
+    background-color: rgb(218, 209, 209);
+    padding: 30px;
+    color: rgba(92, 150, 211, 0.847);
+}
+
+
+#description{
+    font-family: "Space Mono";
+    font-size: 25px;
+    font-weight: bold;
+    margin-bottom: 30px;
+    margin-top: 0px;
+
+}
+
+#degrees{
+    margin-top: 0px;
+    margin-bottom: 0px;
+    font-size: 150px;
+    color: rgba(92, 150, 211, 0.847);
+
+    
+}
+
+
+#city1{
+    font-family: "Doto";
+    color: rgba(92, 150, 211, 0.847);
+    font-size: 70px;
+    margin-bottom: 0px;
+}
+
+#answer{
+    font-size: 16px;
+    border-radius: 16px;
+    padding: 20px;
+    background-color: rgba(0, 0, 0, 0.061);
+    font-family: "Space Mono";
+    font-weight: bold;
+    color: rgba(52, 98, 150, 0.847);
+}
+
+#close{
+    position: absolute;
+    background-color: rgba(255, 255, 255, 0); 
+    color: rgba(52, 98, 150, 0.847);
+    width: 75px;
+    height: 45px;
+    border: 2px solid rgba(52, 98, 150, 0.847);
+    border-radius: 16px;
+    font-size: 18px;  
+    top: 12px;
+    left: 12px;
+}
+
+#close:hover{
+    background-color: rgba(36, 69, 187, 0.127);
+    scale: 1.1;
+}
+
+
+
+
+

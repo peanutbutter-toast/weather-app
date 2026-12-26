@@ -1,32 +1,55 @@
 <html>
     <head>
         <title>whether or not?</title>
+        <meta charset = "UTF-8">
         <link rel="stylesheet" href="styles.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <!--fonts-->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+         <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Doto:wght@100..900&family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+        
     </head>
     <body>
-        <h1>whether</h1>
-        <h2>or not</h2> <!-- add umbrella question mark icon-->
-        
+        <h1 id="whether">whether</h1>
+        <h2>or not?</h2>
+        <div id="inputArea">
         <!--input -->
-        <label for="city">city:</label>
+        <label id="cityLabel" for="city">city:</label>
         <input type="text" id="city" placeholder="six seven city"> 
 
         <!--sun shaped button-->
-        <button type="button" id="submit">get weather <img id="buttonImg"
-            src="assets/button-sun.png"></button>
+        <button type="button" id="submit">
+            <img class="buttonImg" src="assets/search-symbol.png">
+        </button>
+        </div>
 
-        <!--floating questions-->
-        <p id="questions">click on a question!</p>
-        <button type="button" id="umbrella">umbrella or not?</button>
-        <button type="button" id="sunglasses">sunglasses or not?</button>
+        <!--question checkboxes-->
+        <div id="questions">
+<label class="toggle-switch">
+  <input type="checkbox" id="umbrella" />
+  <span class="switch" aria-hidden="true">
+    <span class="dot"></span>
+  </span>
+  <span class="toggle-label">umbrella or not?</span>
+</label>
+
+<label class="toggle-switch">
+  <input type="checkbox" id="sunglasses" />
+  <span class="switch" aria-hidden="true">
+    <span class="dot"></span>
+  </span>
+  <span class="toggle-label">sunglasses or not?</span>
+</label>
+        </div>
         <!-- output popup-->
-        <dialog id="output">
-            <h1 id="city1">Toronto</h1> <!--set default text to toronto for styling-->
-            <div id="degreeArea">
+        <dialog id="output" >
+            <h2 id="city1"></h2>
                 <img>
-                <p id="degrees">67</p>
-            </div>
-            <p id="description"></p>
+                <h1 id="degrees"></h1>
+                <p id="description"></p>
             <p id="answer"></p>
             <button type="button" id="close">close</button>
 

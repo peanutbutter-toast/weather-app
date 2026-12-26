@@ -52,10 +52,19 @@ const sunglasses = document.getElementById("sunglasses");
 // check which button is clicked
 let isUmbrella = false;
 let isSunglasses = false;
+umbrella.addEventListener("click", () => 
+  {if(umbrella.checked){
+  isUmbrella = true;
+}})
 
-umbrella.addEventListener("click", (e) => isUmbrella = true);
-sunglasses.addEventListener("click", (e) => isSunglasses = true);
+sunglasses.addEventListener("click", () => 
+  {if(sunglasses.checked){
+  isSunglasses = true;
+}})
 
+if(sunglasses.checked){
+  isSunglasses = true;
+}
 submit.addEventListener("click",  (e) => {
     const cityInput = input.value.trim();
     updateOutput(cityInput);
@@ -145,11 +154,11 @@ async function updateOutput(cityInput){
     if (cloudCover < 70 || uvIndex >= 3) {
       answer.innerHTML += `Yes (unless it's nighttime)! Be sure to wear sunscreen as well. Cloud cover is ${cloudCover}% and the UV index is ${uvIndex}.<br>`;
     } else {
-      answer.innerHTML += `Probably not needed. Cloud cover is ${cloudCover}% and the UV index is ${uvIndex}.<br>`;
+      answer.innerHTML += `Sunglasses are probably not needed. Cloud cover is ${cloudCover}% and the UV index is ${uvIndex}.<br>`;
     }
   }
     city1.textContent = name; // safer to use textContent rather than innerHTML
-    degreesEl.textContent = Math.round(temp); // so it doesn't return a float
+    degreesEl.innerHTML = `${Math.round(temp)}<span style="font-size: 90px; vertical-align: super">°C</span>`; // so it doesn't return a float
     descriptOutput.textContent = description;
 
     output.showModal();
